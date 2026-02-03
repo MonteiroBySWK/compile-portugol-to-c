@@ -1,0 +1,3 @@
+inteiro x
+x = 10
+escreva(x)

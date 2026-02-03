@@ -1,0 +1,4 @@
+funcao soma(a, b)
+inicio
+    retorne a + b;
+fim

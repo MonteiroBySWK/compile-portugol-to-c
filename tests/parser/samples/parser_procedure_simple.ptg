@@ -1,0 +1,4 @@
+procedimento mostrar(x)
+inicio
+    escreva(x);
+fim

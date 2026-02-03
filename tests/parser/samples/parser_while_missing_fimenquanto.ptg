@@ -1,0 +1,4 @@
+inteiro i;
+i = 0;
+enquanto (i < 1) faca
+    i = i + 1;

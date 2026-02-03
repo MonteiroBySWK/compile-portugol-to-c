@@ -1,0 +1,9 @@
+funcao inteiro f()
+inicio
+    retorne 1;
+fim
+
+funcao inteiro f()
+inicio
+    retorne 2;
+fim

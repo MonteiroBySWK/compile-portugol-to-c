@@ -1,0 +1,3 @@
+inteiro x;
+x = "ola";
+escreva(x);

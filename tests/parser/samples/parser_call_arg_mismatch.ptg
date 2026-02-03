@@ -1,0 +1,7 @@
+inteiro soma(inteiro a, inteiro b)
+inicio
+    retorne a + b;
+fim
+
+inteiro r;
+r = soma(1);

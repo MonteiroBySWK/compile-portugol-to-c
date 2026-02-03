@@ -1,0 +1,7 @@
+funcao real soma(real a, inteiro b)
+inicio
+    retorne a + b;
+fim
+
+real r;
+r = soma(1.5, 2);

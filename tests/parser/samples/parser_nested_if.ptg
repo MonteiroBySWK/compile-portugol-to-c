@@ -1,0 +1,7 @@
+inteiro x;
+inteiro y;
+se (x > 0) entao
+    se (y > 0) entao
+        escreva(x);
+    fimse
+fimse

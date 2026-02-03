@@ -1,0 +1,5 @@
+inteiro x;
+x = 0;
+se (x > 0) entao
+    escreva(x);
+fimse

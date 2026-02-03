@@ -1,0 +1,4 @@
+funcao inteiro soma()
+inicio
+    retorne 1.5;
+fim

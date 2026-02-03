@@ -1,0 +1,6 @@
+inteiro x;
+x = 10;
+escreva(x);
+inteiro x;
+x = 10;
+escreva(x);
